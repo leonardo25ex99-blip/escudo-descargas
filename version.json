@@ -1,7 +1,7 @@
 {
- "codigo": 17,
- "nombre": "2.2.2",
- "notas": "El análisis ya no se detiene en carpetas muy grandes.",
+ "codigo": 18,
+ "nombre": "3.0",
+ "notas": "La compra se activa en línea y vincular tus dispositivos es al momento. Abre Escudo con internet después de actualizar.",
  "apk": "EscudoAntivirus.apk",
- "sha256": "e70b3aed0a58dd27775b03ffd4d8b65c7b5c1f691425ffe29e11b88cd1150c13"
+ "sha256": "8347bfd057664e201c42578d9c0dd11f33ec78039197580db0125085bef2c467"
 }
